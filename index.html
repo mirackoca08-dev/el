@@ -1,48 +1,52 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <form id="myForm">
-        <label for="username">Please enter your username:</label>
-        <input type="text" id="username" name="username">
-        <br>
-        <label for="password">Password:</label>
-        <input type="password" id="password" name="password">
-        <br>
-        <input type="submit" value="Submit">
-    </form>
+<div class = "backgrund">
+
+    <div class="box">
+        <h2>Logga in</h2>
+
+        <form id="myForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+
+            <label for="Mail">Email:</label>
+            <input type="text" id="Mail" name="Mail">
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
 
     <script>
         let username = null;
         const form = document.getElementById('myForm');
 
         form.addEventListener('submit', function (event){
-            event.preventDefault(); //behövs för att formen ska fungera!
-            
-            //Dessa två tar ut värdet, aka texten från de två inputsen
+            event.preventDefault();
+
+            const Email = document.getElementById('Mail').value;
             const text = document.getElementById('username').value;
             const password = document.getElementById('password').value;
-            
-            //Debuggande för att se att texten tas in correct
-            console.log(text + password);
-            
-            //Extremt enkel kontroll av användarn och lösenord!
-            //Bör göras på backend istället för frontend men men ...
-            if(text == "test" && password == "paswrd"){
+
+            if(text == "akhi" && password == "1" && Email == "mirac.koca08@gmail.com"){
                 username = text;
-                //skickar användaren med deras användarnamn till en ny sida
-                //Även detta är inte ett säkert sätt att skicka information, men men ...
-                
-                window.location.href = `javascript exempel 4,2.html?username=${encodeURIComponent(username)}`;
+            window.location.href = `main.html?username=${encodeURIComponent(username)}`;
             }
             else{
                 alert("Fel användarnamn eller lösenord!");
             }
         });
     </script>
-</body> 
-</html>  
-    
+
+</body>
+</html> 

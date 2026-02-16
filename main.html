@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+<div class = "backgrund"> 
+<div class = "image-container"> 
+    <div class = "box">      
+<img src ="https://eu-central-1-shared-euc1-02.graphassets.com/AMcYXQcgeRNu5q0szWSm1z/WiRd1BrDStunGUqQ2kny" alt Elscotter 1>
+<h3> Elscotter 1</h3>
+<p> 3 kr per minut</p>
+<p>20 km/h</p>
+</div>
+
+    <div class = "box"> 
+<img src ="https://teknikveckan.fra1.cdn.digitaloceanspaces.com/uploads/2022/04/ryde.jpg" alt Elscotter 2>
+<h3> Elscotter 2 </h3>
+<p> 5 kr per minut</p>
+<p>30 km/h</p>
+
+
+
+
+
+    </div>
+
+    <div class = "box"> 
+<img src ="https://static.feber.se/article_images/56/52/50/565250.jpg" alt Elscotter 3>
+
+
+<h3>Elscotter 3   </h3>
+<p> 8 kr per minut </p>
+<p>45 km/h</p>
+
+
+
+
+
+
+    </div>
+</div>
+</div>
+
+
+<div id="historyBox" class="history">
+    <h3>Historik</h3>
+    <p id="historyText">Ingen scooter vald ännu.</p>
+</div>
+
+</div>
+</body>
+<script>
+    const boxes = document.querySelectorAll('.image-container .box');
+    const historyText = document.getElementById('historyText');
+
+    boxes.forEach(box => {
+        box.addEventListener('click', function() {
+
+            boxes.forEach(b => {
+                b.classList.remove("selected");
+                b.classList.add("not-selected");
+            });
+
+            this.classList.remove("not-selected");
+            this.classList.add("selected");
+
+            const scooterName = this.querySelector("h3").innerText;
+            historyText.innerText = "Du har hyrt " + scooterName;
+        });
+    });
+</script>
+</body>
+</html> 
