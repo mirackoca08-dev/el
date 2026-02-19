@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body><!--Det här är en HTML-kod som skapar en enkel inloggningssida. Den innehåller en rubrik med texten "Logga in" och ett formulär där användaren kan skriva in sitt användarnamn, lösenord och email. Det finns också en knapp som man trycker på för att skicka in uppgifterna. Sidan är kopplad till en CSS-fil som bestämmer hur den ska se ut-->
 <div class = "backgrund">
 
     <div class="box">
@@ -26,10 +26,12 @@
             <input type="submit" value="Submit">
         </form>
     </div>
-
+<!--JavaScripten gör så att något händer när man trycker på Submit. Den kollar vad användaren
+ har skrivit in i fälten.  Om allt är rätt skickas man till en ny sida. 
+ Om något är fel får man ett felmeddelande.-->
     <script>
         let username = null;
-        const form = document.getElementById('myForm');
+        const form = document.getElementById('myForm'); 
 
         form.addEventListener('submit', function (event){
             event.preventDefault();

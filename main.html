@@ -9,7 +9,9 @@
 
 
 <body>
-<div class = "backgrund"> 
+<div class = "backgrund"> <!--Det här är en webbsida som visar tre olika elskotrar med bilder, namn, pris per minut och hastighet. 
+    När man klickar på en av skotrarna markeras den och texten i “Historik”-rutan ändras för att visa vilken scooter man har valt. 
+    Sidan använder CSS för layout och styling, och JavaScript för att hantera klickhändelser och uppdatera historiken.-->
 <div class = "image-container"> 
     <div class = "box">      
 <img src ="https://eu-central-1-shared-euc1-02.graphassets.com/AMcYXQcgeRNu5q0szWSm1z/WiRd1BrDStunGUqQ2kny" alt Elscotter 1>
@@ -55,7 +57,10 @@
 
 </div>
 </body>
+<!--När man klickar på en scooter markeras den och de andra avmarkeras. 
+Sedan uppdateras texten längst ner så det står vilken scooter man har hyrt.-->
 <script>
+
     const boxes = document.querySelectorAll('.image-container .box');
     const historyText = document.getElementById('historyText');
 
